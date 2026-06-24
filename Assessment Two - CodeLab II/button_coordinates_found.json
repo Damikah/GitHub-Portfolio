@@ -1,0 +1,392 @@
+{
+  "start_start": [
+    639,
+    472,
+    779,
+    514
+  ],
+  "menu_back": [
+    615,
+    464,
+    783,
+    525
+  ],
+  "menu_search": [
+    37,
+    253,
+    121,
+    336
+  ],
+  "menu_favorites": [
+    919,
+    257,
+    957,
+    337
+  ],
+  "search_name_home": [
+    28,
+    16,
+    192,
+    51
+  ],
+  "search_name_back": [
+    837,
+    538,
+    979,
+    586
+  ],
+  "search_name_search": [
+    827,
+    122,
+    987,
+    156
+  ],
+  "search_name_input": [
+    288,
+    138,
+    707,
+    190
+  ],
+  "search_name_random": [
+    824,
+    308,
+    987,
+    346
+  ],
+  "search_name_random_pokemon": [
+    824,
+    308,
+    987,
+    346
+  ],
+  "search_name_play_cry": [
+    820,
+    372,
+    987,
+    412
+  ],
+  "search_name_add_favorites": [
+    821,
+    180,
+    989,
+    220
+  ],
+  "search_name_compare": [
+    823,
+    242,
+    990,
+    284
+  ],
+  "search_name_search_type_button": [
+    448,
+    510,
+    528,
+    571
+  ],
+  "search_type_home": [
+    36,
+    10,
+    197,
+    46
+  ],
+  "search_type_back": [
+    841,
+    530,
+    979,
+    584
+  ],
+  "search_type_search": [
+    824,
+    111,
+    985,
+    152
+  ],
+  "search_type_input": [
+    287,
+    243,
+    706,
+    292
+  ],
+  "search_type_random": [
+    822,
+    304,
+    985,
+    342
+  ],
+  "search_type_random_pokemon": [
+    822,
+    304,
+    985,
+    342
+  ],
+  "search_type_play_cry": [
+    823,
+    365,
+    986,
+    406
+  ],
+  "search_type_add_to_favorites": [
+    826,
+    174,
+    987,
+    214
+  ],
+  "search_type_compare": [
+    821,
+    237,
+    982,
+    277
+  ],
+  "search_type_search_name_button": [
+    457,
+    37,
+    550,
+    92
+  ],
+  "results_home": [
+    45,
+    18,
+    185,
+    41
+  ],
+  "results_back": [
+    849,
+    509,
+    970,
+    552
+  ],
+  "results_add_fav": [
+    430,
+    423,
+    588,
+    449
+  ],
+  "results_play_cry": [
+    438,
+    526,
+    585,
+    552
+  ],
+  "results_sprite": [
+    374,
+    184,
+    648,
+    346
+  ],
+  "results_battle": [
+    771,
+    148,
+    988,
+    482
+  ],
+  "results_info": [
+    34,
+    140,
+    256,
+    474
+  ],
+  "results_compare": [
+    436,
+    475,
+    585,
+    499
+  ],
+  "search_results_home": [
+    33,
+    14,
+    197,
+    51
+  ],
+  "search_results_back": [
+    846,
+    536,
+    977,
+    590
+  ],
+  "search_results_play_cry": [
+    436,
+    551,
+    594,
+    584
+  ],
+  "search_results_pokemon_sprite_output_box": [
+    372,
+    182,
+    657,
+    368
+  ],
+  "search_results_battle_stats": [
+    769,
+    146,
+    991,
+    508
+  ],
+  "search_results_information": [
+    29,
+    145,
+    261,
+    510
+  ],
+  "search_results_add_to_favorites": [
+    431,
+    443,
+    593,
+    480
+  ],
+  "search_results_compare": [
+    427,
+    499,
+    595,
+    535
+  ],
+  "favorites_home": [
+    31,
+    18,
+    197,
+    58
+  ],
+  "favorites_back": [
+    844,
+    530,
+    979,
+    586
+  ],
+  "favorites_output": [
+    312,
+    154,
+    717,
+    414
+  ],
+  "favorites_favorites_ioutput_box": [
+    312,
+    154,
+    717,
+    414
+  ],
+  "compare_home": [
+    33,
+    10,
+    201,
+    49
+  ],
+  "compare_back": [
+    841,
+    536,
+    995,
+    592
+  ],
+  "compare_sprite1": [
+    277,
+    153,
+    471,
+    246
+  ],
+  "compare_sprite2": [
+    555,
+    151,
+    749,
+    244
+  ],
+  "compare_output": [
+    279,
+    282,
+    750,
+    468
+  ],
+  "compare_pokemon_sprite_one": [
+    277,
+    153,
+    471,
+    246
+  ],
+  "compare_pokemon_sprite_two": [
+    555,
+    151,
+    749,
+    244
+  ],
+  "compare_battle_stats_output_box": [
+    279,
+    282,
+    750,
+    468
+  ],
+  "no_favorites_home": [
+    29,
+    22,
+    196,
+    62
+  ],
+  "no_favorites_back": [
+    813,
+    518,
+    965,
+    578
+  ],
+  "no_compare_home": [
+    27,
+    18,
+    194,
+    58
+  ],
+  "no_compare_back": [
+    811,
+    512,
+    966,
+    576
+  ],
+  "no_page_home": [
+    38,
+    29,
+    190,
+    53
+  ],
+  "no_page_back": [
+    814,
+    502,
+    954,
+    543
+  ],
+  "loading_yes": [
+    351,
+    307,
+    475,
+    344
+  ],
+  "loading_no": [
+    551,
+    308,
+    675,
+    343
+  ],
+  "search_results_play cry": [
+    436,
+    551,
+    594,
+    584
+  ],
+  "search_results_pokemon sprite output box": [
+    372,
+    182,
+    657,
+    368
+  ],
+  "search_results_battle stats": [
+    769,
+    146,
+    991,
+    508
+  ],
+  "search_name_search_name_input": [
+    288,
+    138,
+    707,
+    190
+  ],
+  "search_type_search_type_input_box": [
+    287,
+    243,
+    706,
+    292
+  ]
+}
